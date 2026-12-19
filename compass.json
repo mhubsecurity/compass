@@ -1,0 +1,881 @@
+{
+ "schema_version": 1,
+ "model_version": "1.12.7",
+ "generated_at": "2026-12-19T21:36:43+00:00",
+ "data_date": "2026-12-18",
+ "degraded": true,
+ "problems": [
+  "fred: failed (403 Client Error: Forbidden for url: https://fred.stlouisfed)"
+ ],
+ "sources": {
+  "dxy_daily": {
+   "ok": true,
+   "last_data": "2026-12-18",
+   "fetched_at": "2026-12-19T21:33:50+00:00"
+  },
+  "dxy_1h": {
+   "ok": true,
+   "last_data": "2026-12-18",
+   "fetched_at": "2026-12-19T21:33:52+00:00"
+  },
+  "gold": {
+   "ok": true,
+   "last_data": "2026-12-18",
+   "fetched_at": "2026-12-19T21:33:53+00:00"
+  },
+  "ixic": {
+   "ok": true,
+   "last_data": "2026-12-18",
+   "fetched_at": "2026-12-19T21:33:57+00:00"
+  },
+  "spx": {
+   "ok": true,
+   "last_data": "2026-12-18",
+   "fetched_at": "2026-12-19T21:34:03+00:00"
+  },
+  "spx_long": {
+   "ok": true,
+   "last_data": "2026-12-18",
+   "fetched_at": "2026-12-19T21:34:04+00:00"
+  },
+  "dxy_long": {
+   "ok": true,
+   "last_data": "2026-12-18",
+   "fetched_at": "2026-12-19T21:34:06+00:00"
+  },
+  "coinmetrics": {
+   "ok": true,
+   "last_data": "2026-12-18",
+   "fetched_at": "2026-12-19T21:34:07+00:00"
+  },
+  "fred": {
+   "ok": false,
+   "last_data": null,
+   "fetched_at": "2026-12-19T21:34:12+00:00"
+  },
+  "fear_greed": {
+   "ok": true,
+   "last_data": "2026-12-19",
+   "fetched_at": "2026-12-19T21:34:21+00:00"
+  },
+  "cftc": {
+   "ok": true,
+   "last_data": "2026-12-16",
+   "fetched_at": "2026-12-19T21:34:25+00:00"
+  },
+  "santiment": {
+   "ok": true,
+   "last_data": "2026-11-17",
+   "fetched_at": "2026-12-19T21:34:29+00:00"
+  },
+  "cftc_aggregate": {
+   "ok": true,
+   "last_data": null,
+   "fetched_at": "2026-12-19T21:34:33+00:00"
+  }
+ },
+ "compass": 15.6,
+ "zone": "EXTREME BOTTOM",
+ "zone_action": "Buy crypto (DCA). Nobody wants it.",
+ "regime": "CAPITULATION",
+ "regime_action": "BUY crypto in tranches (DCA), the floor is near",
+ "assets": {
+  "crypto": "BUY",
+  "gold": "hold",
+  "dollar": "spend the cash you kept"
+ },
+ "state": "FLUSH",
+ "state_text": "Capitulation flush since 2026-12-05 (low 42,835): first-tranche DCA zone. Not confirmed yet.",
+ "flush_low": 42835,
+ "flush_date": "2026-12-05",
+ "days_since_flush": 13,
+ "pct_above_flush_low": 0.068,
+ "top_gate": false,
+ "wk_bear_div": false,
+ "btc": 45730,
+ "dxy": 106.29,
+ "dxy_ma50": 103.87,
+ "dxy_below_50d": false,
+ "dxy_trend": -0.96,
+ "dxy_zone": "very heavy 105-110",
+ "gold": 3678,
+ "fng": 10.0,
+ "us10y": 4.99,
+ "whale_score": 0.57,
+ "turnover_1d": 2.06,
+ "mvrv": 0.92,
+ "drawdown_from_ath": -0.634,
+ "bottom_score": 47.4,
+ "capitulation_score": 53.0,
+ "dollar_score": 34.2,
+ "top_score": 0.0,
+ "dollar_top_risk": 0.52,
+ "usd_long_bn": 35.2,
+ "usd_long_pct": 0.91,
+ "printing": false,
+ "net_liq_13w": 0.0044,
+ "fed_funds": 4.14,
+ "fed_funds_3m_chg": 0.26,
+ "saving_rate": 4.1,
+ "checklist": "- Bottom forming (47/100): capitulation pieces are arriving. Scale in slowly, keep most powder dry.\n- Whale activity 0.57: quiet (needs >=0.7, with today's turnover 2.1x normal).\n- MVRV 0.92 < 1: holders under water on average (every cycle low had MVRV 0.6-0.85).\n- Timing: inside the four-year-cycle low window.\n- DXY 106.3: very heavy 105-110.\n- Dollar longs crowded: $35bn across FX futures, 91th percentile since 2012 (contrarian: dollar top risk).\n- Dollar trend is strongly UP: the key headwind is still in place. The bottom is confirmed only when DXY turns down while BTC turns up.\n- 12-week dollar lead is negative (-1.3%): the dollar's rise 3 months ago still weighs on BTC for weeks.",
+ "live": {
+  "btc_live": 47198,
+  "btc_24h_pct": 3.4,
+  "btc_24h_low": 45556,
+  "btc_24h_high": 47478,
+  "today_low": 45712,
+  "yesterday_low": 43818,
+  "source": "binance",
+  "live_at": "2026-12-19T21:34:36+00:00",
+  "dxy_live": 106.44,
+  "gold_live": 3656.959,
+  "age_h": 0.04,
+  "prov_date": "2026-12-19",
+  "dxy_quote": {
+   "value": 106.44,
+   "at": "2026-12-18T21:58:37Z",
+   "market": "closed",
+   "stale": true,
+   "age_min": 1416,
+   "source": "biquote"
+  },
+  "gold_quote": {
+   "value": 3656.959,
+   "at": "2026-12-18T21:57:50Z",
+   "market": "closed",
+   "stale": true,
+   "age_min": 1417,
+   "source": "biquote"
+  },
+  "volume": {
+   "ratio": 0.7478291838458123,
+   "usd24_bn": 2.67,
+   "exchanges": [
+    "binance",
+    "coinbase",
+    "okx",
+    "bybit",
+    "kraken"
+   ],
+   "failed": [],
+   "price_median": 47197.7,
+   "prices": {
+    "binance": 47198,
+    "coinbase": 47170,
+    "okx": 47198,
+    "bybit": 47200,
+    "kraken": 47163
+   },
+   "shares_pct": {
+    "binance": 35,
+    "coinbase": 12,
+    "okx": 14,
+    "bybit": 32,
+    "kraken": 7
+   }
+  }
+ },
+ "live_vs_flush_low": 0.102,
+ "live_est": {
+  "compass": 18.307,
+  "bottom_score": 41.09,
+  "capitulation_score": 43.626,
+  "dollar_score": 35.172,
+  "top_score": 0.0,
+  "whale_score": 0.431,
+  "r_turnover_1d": 0.791,
+  "vol_spike": 0.947,
+  "mvrv": 0.948,
+  "btc_dd_ath": -0.622,
+  "compass_day": 21.34,
+  "state": "FLUSH",
+  "zone": "EXTREME BOTTOM",
+  "regime": "CAPITULATION",
+  "flush_low": 42835,
+  "t1d_est": 0.79,
+  "vol_est": 0.74,
+  "nowcast": {
+   "qv_ratio_today": 0.75,
+   "fit_turnover": {
+    "a": -0.008,
+    "b": 0.78,
+    "r": 0.776,
+    "n": 240
+   },
+   "fit_volume": {
+    "a": -0.017,
+    "b": 0.993,
+    "r": 0.98
+   }
+  }
+ },
+ "live_fresh": true,
+ "dca": {
+  "gate_recent": false,
+  "halving_window": false,
+  "halving_window_next": [
+   "2029-07-15",
+   "2030-01-14"
+  ],
+  "today": {
+   "zone": "BUY",
+   "mult": 4,
+   "sell_pct": 0,
+   "text": "Buy 4x your weekly base",
+   "sell_at": 70,
+   "compass": 15.6
+  },
+  "last_monday": {
+   "zone": "BUY",
+   "mult": 4,
+   "sell_pct": 0,
+   "text": "Buy 4x your weekly base",
+   "sell_at": 70,
+   "date": "2026-12-14",
+   "compass": 14.0
+  },
+  "risk": 0.135,
+  "policy": {
+   "qt_end": "2025-12-31",
+   "first_cut": "2025-09-18",
+   "active": false,
+   "text": "No policy-turn warning. Last QT end 2025-12-31, last first cut 2025-09-18."
+  },
+  "backtest": [
+   {
+    "window": "2013 to now",
+    "flat": 43.49,
+    "ladder": 78.02,
+    "flat_new": 70700,
+    "ladder_new": 20719
+   },
+   {
+    "window": "2018 to now",
+    "flat": 2.77,
+    "ladder": 9.61,
+    "flat_new": 46800,
+    "ladder_new": 17300
+   },
+   {
+    "window": "2014 to 2017 top",
+    "flat": 34.95,
+    "ladder": 35.3,
+    "flat_new": 20600,
+    "ladder_new": 21000
+   },
+   {
+    "window": "2018 to 2021 top",
+    "flat": 7.45,
+    "ladder": 9.91,
+    "flat_new": 20200,
+    "ladder_new": 17300
+   },
+   {
+    "window": "2021 top to 2025 top",
+    "flat": 3.27,
+    "ladder": 4.6,
+    "flat_new": 20400,
+    "ladder_new": 19793
+   },
+   {
+    "window": "2022 to now",
+    "flat": 1.06,
+    "ladder": 1.87,
+    "flat_new": 25900,
+    "ladder_new": 19700
+   }
+  ],
+  "rules": {
+   "buy_below": 50,
+   "step": 10,
+   "sell_at": 70,
+   "sell_at_gate": 55,
+   "sell_pct_step": 2
+  }
+ },
+ "fed": {
+  "generated_at": "2026-12-19T21:36:24+00:00",
+  "last_meeting": {
+   "date": "2026-12-09",
+   "action": "hike",
+   "lo": 4.0,
+   "hi": 4.25,
+   "size": 0.25,
+   "yes": 12,
+   "no": 0,
+   "dissent": [],
+   "statement_code": "20261209",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  "prev_meeting": {
+   "date": "2026-10-28",
+   "action": "hold",
+   "lo": 3.75,
+   "hi": 4.0,
+   "size": 0.25,
+   "yes": 10,
+   "no": 2,
+   "dissent": [
+    {
+     "text": "Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.",
+     "dir": "hawkish"
+    }
+   ]
+  },
+  "diff": {
+   "removed": [
+    "The accumulation of more information will help the Committee determine the policy stance appropriate to ensure a timely return of inflation to the Committee's 2 percent goal.",
+    "Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+   ],
+   "added": [
+    "Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal."
+   ],
+   "similarity": 0.824
+  },
+  "dots": {
+   "release": "20261209",
+   "year": "2027",
+   "median_next": 4.6,
+   "prev_next": 4.1,
+   "drift": 0.5,
+   "lr": 3.4,
+   "lr_drift": 0.2,
+   "path": {
+    "2026": 4.1,
+    "2027": 4.6,
+    "2028": 4.1,
+    "2029": 3.6,
+    "LR": 3.4
+   },
+   "prev_label": "September"
+  },
+  "dots_prev": {
+   "release": "20260916",
+   "year": "2027",
+   "median_next": 4.1,
+   "prev_next": null,
+   "drift": null,
+   "lr": 3.2,
+   "lr_drift": null,
+   "path": {
+    "2026": 4.1,
+    "2027": 4.1,
+    "2028": 3.9,
+    "2029": 3.6,
+    "LR": 3.2
+   },
+   "prev_label": null
+  },
+  "range": [
+   4.0,
+   4.25
+  ],
+  "mid": 4.125,
+  "y2": 4.71,
+  "y2_date": "2026-12-16",
+  "expect": 0.6,
+  "expect_text": "market expects more hikes",
+  "hikes_12m": 2,
+  "cuts_12m": 0,
+  "phase": "HIKING",
+  "phase_text": "Hiking, and the bond market expects more",
+  "prev_phase": "HIKING",
+  "base_rates": {
+   "HIKING": {
+    "episodes": 22,
+    "days": 2799,
+    "since": "1983-03-31",
+    "S&P 500|6m": {
+     "med": 5.3,
+     "up": 82,
+     "n": 2732
+    },
+    "S&P 500|12m": {
+     "med": 12.9,
+     "up": 83,
+     "n": 2732
+    },
+    "Gold|6m": {
+     "med": 6.8,
+     "up": 77,
+     "n": 1137
+    },
+    "Gold|12m": {
+     "med": 12.8,
+     "up": 84,
+     "n": 1137
+    },
+    "Dollar|6m": {
+     "med": -0.0,
+     "up": 50,
+     "n": 2732
+    },
+    "Dollar|12m": {
+     "med": 0.9,
+     "up": 53,
+     "n": 2732
+    },
+    "BTC|6m": {
+     "med": 8.3,
+     "up": 55,
+     "n": 798
+    },
+    "BTC|12m": {
+     "med": 51.9,
+     "up": 69,
+     "n": 798
+    }
+   },
+   "LATE_HIKING": {
+    "episodes": 13,
+    "days": 520,
+    "since": "1986-04-02",
+    "S&P 500|6m": {
+     "med": 8.7,
+     "up": 84,
+     "n": 520
+    },
+    "S&P 500|12m": {
+     "med": 19.6,
+     "up": 86,
+     "n": 520
+    },
+    "Gold|6m": {
+     "med": 4.0,
+     "up": 80,
+     "n": 360
+    },
+    "Gold|12m": {
+     "med": 16.0,
+     "up": 98,
+     "n": 360
+    },
+    "Dollar|6m": {
+     "med": -0.2,
+     "up": 47,
+     "n": 520
+    },
+    "Dollar|12m": {
+     "med": -2.5,
+     "up": 39,
+     "n": 520
+    },
+    "BTC|6m": {
+     "med": 26.8,
+     "up": 86,
+     "n": 239
+    },
+    "BTC|12m": {
+     "med": 73.1,
+     "up": 100,
+     "n": 239
+    }
+   },
+   "PAUSE_AFTER_HIKES": {
+    "episodes": 11,
+    "days": 1267,
+    "since": "1985-12-16",
+    "S&P 500|6m": {
+     "med": 7.4,
+     "up": 80,
+     "n": 1267
+    },
+    "S&P 500|12m": {
+     "med": 12.9,
+     "up": 75,
+     "n": 1267
+    },
+    "Gold|6m": {
+     "med": 10.5,
+     "up": 83,
+     "n": 810
+    },
+    "Gold|12m": {
+     "med": 31.0,
+     "up": 81,
+     "n": 810
+    },
+    "Dollar|6m": {
+     "med": 0.2,
+     "up": 52,
+     "n": 1267
+    },
+    "Dollar|12m": {
+     "med": -1.3,
+     "up": 40,
+     "n": 1267
+    },
+    "BTC|6m": {
+     "med": 35.2,
+     "up": 75,
+     "n": 564
+    },
+    "BTC|12m": {
+     "med": 49.4,
+     "up": 90,
+     "n": 564
+    }
+   },
+   "CUTTING": {
+    "episodes": 22,
+    "days": 1889,
+    "since": "1982-10-01",
+    "S&P 500|6m": {
+     "med": 6.3,
+     "up": 70,
+     "n": 1889
+    },
+    "S&P 500|12m": {
+     "med": 12.7,
+     "up": 88,
+     "n": 1765
+    },
+    "Gold|6m": {
+     "med": 14.0,
+     "up": 71,
+     "n": 459
+    },
+    "Gold|12m": {
+     "med": 25.8,
+     "up": 88,
+     "n": 335
+    },
+    "Dollar|6m": {
+     "med": -0.1,
+     "up": 49,
+     "n": 1889
+    },
+    "Dollar|12m": {
+     "med": 1.8,
+     "up": 54,
+     "n": 1765
+    },
+    "BTC|6m": {
+     "med": -6.0,
+     "up": 39,
+     "n": 408
+    },
+    "BTC|12m": {
+     "med": -5.2,
+     "up": 44,
+     "n": 366
+    }
+   },
+   "EMERGENCY_CUTS": {
+    "episodes": 17,
+    "days": 2075,
+    "since": "1982-10-07",
+    "S&P 500|6m": {
+     "med": 4.8,
+     "up": 66,
+     "n": 2075
+    },
+    "S&P 500|12m": {
+     "med": 10.6,
+     "up": 68,
+     "n": 2075
+    },
+    "Gold|6m": {
+     "med": 10.0,
+     "up": 74,
+     "n": 670
+    },
+    "Gold|12m": {
+     "med": 10.2,
+     "up": 77,
+     "n": 670
+    },
+    "Dollar|6m": {
+     "med": -3.0,
+     "up": 36,
+     "n": 2075
+    },
+    "Dollar|12m": {
+     "med": -4.4,
+     "up": 41,
+     "n": 2075
+    },
+    "BTC|6m": {
+     "med": 28.3,
+     "up": 87,
+     "n": 267
+    },
+    "BTC|12m": {
+     "med": 123.5,
+     "up": 100,
+     "n": 267
+    }
+   },
+   "NEUTRAL": {
+    "episodes": 14,
+    "days": 2990,
+    "since": "1982-09-27",
+    "S&P 500|6m": {
+     "med": 5.8,
+     "up": 74,
+     "n": 2928
+    },
+    "S&P 500|12m": {
+     "med": 10.4,
+     "up": 82,
+     "n": 2919
+    },
+    "Gold|6m": {
+     "med": 1.4,
+     "up": 54,
+     "n": 2165
+    },
+    "Gold|12m": {
+     "med": -0.2,
+     "up": 49,
+     "n": 2156
+    },
+    "Dollar|6m": {
+     "med": 1.7,
+     "up": 61,
+     "n": 2928
+    },
+    "Dollar|12m": {
+     "med": 2.2,
+     "up": 64,
+     "n": 2919
+    },
+    "BTC|6m": {
+     "med": 0.8,
+     "up": 52,
+     "n": 1278
+    },
+    "BTC|12m": {
+     "med": 11.2,
+     "up": 53,
+     "n": 1230
+    }
+   }
+  },
+  "market_path": {
+   "asof": "2026-12-18",
+   "r_now": 4.14,
+   "meetings": [
+    {
+     "date": "2027-01-27",
+     "pre": 4.14,
+     "post": 4.35,
+     "change": 0.21,
+     "sep": false,
+     "p_hike": 84,
+     "p_cut": 0
+    },
+    {
+     "date": "2027-03-17",
+     "pre": 4.35,
+     "post": 4.538,
+     "change": 0.188,
+     "sep": true,
+     "p_hike": 75,
+     "p_cut": 0
+    },
+    {
+     "date": "2027-04-28",
+     "pre": 4.538,
+     "post": 4.61,
+     "change": 0.072,
+     "sep": false,
+     "p_hike": 29,
+     "p_cut": 0
+    },
+    {
+     "date": "2027-06-09",
+     "pre": 4.61,
+     "post": 4.696,
+     "change": 0.086,
+     "sep": true,
+     "p_hike": 34,
+     "p_cut": 0
+    },
+    {
+     "date": "2027-07-28",
+     "pre": 4.696,
+     "post": 4.715,
+     "change": 0.019,
+     "sep": false,
+     "p_hike": 8,
+     "p_cut": 0
+    },
+    {
+     "date": "2027-09-15",
+     "pre": 4.715,
+     "post": 4.715,
+     "change": 0.0,
+     "sep": true,
+     "p_hike": 0,
+     "p_cut": 0
+    },
+    {
+     "date": "2027-10-27",
+     "pre": 4.715,
+     "post": 4.717,
+     "change": 0.002,
+     "sep": false,
+     "p_hike": 1,
+     "p_cut": 0
+    },
+    {
+     "date": "2027-11-17",
+     "pre": 4.717,
+     "post": 4.655,
+     "change": -0.062,
+     "sep": true,
+     "p_hike": 0,
+     "p_cut": 25
+    }
+   ],
+   "peak": {
+    "date": "2027-06-09",
+    "rate": 4.696
+   },
+   "low": {
+    "date": "2027-01-27",
+    "rate": 4.35
+   },
+   "end": {
+    "date": "2027-11-17",
+    "rate": 4.655
+   },
+   "total": 0.52,
+   "avg": {
+    "2026-12": 4.065,
+    "2027-01": 4.165,
+    "2027-02": 4.35,
+    "2027-03": 4.435,
+    "2027-04": 4.535,
+    "2027-05": 4.61,
+    "2027-06": 4.67,
+    "2027-07": 4.7,
+    "2027-08": 4.715,
+    "2027-09": 4.715,
+    "2027-10": 4.715,
+    "2027-11": 4.69,
+    "2027-12": 4.655,
+    "2028-01": 4.645
+   }
+  },
+  "reaction": {
+   "date": "2026-12-09",
+   "assets": {
+    "Dollar": {
+     "start": 104.73,
+     "jerk": 0.48,
+     "close": -0.16,
+     "z": -0.57
+    },
+    "Gold": {
+     "start": 3810.7,
+     "jerk": -1.65,
+     "close": 1.35,
+     "z": 0.65
+    },
+    "BTC": {
+     "start": 50919.22,
+     "jerk": -2.72,
+     "close": -1.48,
+     "z": -0.29
+    },
+    "S&P 500": {
+     "start": 7245.19,
+     "jerk": -0.84,
+     "close": 0.17,
+     "z": 0.1
+    },
+    "10y yield": {
+     "start": 4.975,
+     "jerk_bp": -4.6,
+     "close_bp": -3.8
+    }
+   },
+   "complete": true
+  },
+  "attention": {
+   "verdict": "DOLLAR FADED",
+   "text": "Hawkish news, but the dollar gave back its jump. Money moved to other markets.",
+   "lead": "Gold"
+  },
+  "next_meeting": {
+   "date": "2027-01-27",
+   "sep": false,
+   "statement": null,
+   "proj": null,
+   "unscheduled": false
+  },
+  "days_to_next": 39,
+  "signal": {
+   "label": "WAIT",
+   "why": [
+    "The Fed is hiking and the 2-year yield sits +0.60 above the Fed range, so the market expects more hikes.",
+    "The dot plot for 2027 moved up +0.50: higher for longer.",
+    "Early sign: the dollar could not hold its jump on hawkish news, so it may be tiring. One day is not a trend yet.",
+    "Futures price about 4 more hike(s), reaching 4.70 by Jun 2027, then 4.66 by Nov 2027."
+   ],
+   "event_window": false
+  },
+  "mix": {
+   "action": "BUY",
+   "text": "Buy 4x your weekly base (Compass ladder). The Fed is still hiking: expect bumpy weeks, but the cheapest prices often come during hikes, so keep the full amount.",
+   "compass_zone": "BUY",
+   "fed_label": "WAIT",
+   "fed_note": "The Fed is still hiking: expect bumpy weeks, but the cheapest prices often come during hikes, so keep the full amount."
+  },
+  "upcoming": [
+   "2027-01-27",
+   "2027-03-17",
+   "2027-04-28",
+   "2027-06-09"
+  ]
+ },
+ "eth_zones": {
+  "updated": "2026-12-07",
+  "context": {
+   "realized_price": 1871,
+   "mvrv": 0.82,
+   "wma200": 2556,
+   "ethbtc_pct_below": 0.37,
+   "past_low_mvrv": [
+    0.3,
+    0.51,
+    0.6,
+    0.79
+   ],
+   "as_of": "2026-12-18"
+  },
+  "zones": [
+   {
+    "id": "A",
+    "name": "First add",
+    "lo": 1385,
+    "hi": 1430,
+    "why": "The April 2025 low (1,385) and a heavy-trading shelf of the last 3 years (1,430). Square of 9 lines at 1,423 and 1,385."
+   },
+   {
+    "id": "B",
+    "name": "Main buy",
+    "lo": 1315,
+    "hi": 1346,
+    "star": true,
+    "why": "Four methods agree: Fibonacci 0.886 of the 2022 to 2025 rise (1,346), a heavy-trading shelf (1,320), the holder-cost ratio of the 2022 and 2025 lows (1,316), and BTC retesting its 42,835 flush low at today's ETH/BTC (1,315)."
+   },
+   {
+    "id": "C",
+    "name": "Deep value",
+    "lo": 1140,
+    "hi": 1245,
+    "why": "The Dec 5 flush low (1,243), the 2023 low (1,191), the 2022-low holder-cost ratio (1,142) and the COVID-style 200-week ratio (1,151)."
+   },
+   {
+    "id": "X",
+    "name": "Extreme, crash only",
+    "lo": 880,
+    "hi": 970,
+    "why": "The COVID-crash holder-cost ratio (970) and the 2022 low (882). Only in a market-wide crash."
+   }
+  ]
+ }
+}
